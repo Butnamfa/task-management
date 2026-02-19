@@ -1,0 +1,39 @@
+{
+    "tasks": [
+        {
+            "id": 1,
+            "title": "Build Login Page",
+            "description": "Create UI for login form with email and password validation",
+            "status": "todo",
+            "createdAt": "2026-02-19"
+        },
+        {
+            "id": 2,
+            "title": "Implement Authentication",
+            "description": "Connect login form to backend API and handle token storage",
+            "status": "doing",
+            "createdAt": "2026-02-18"
+        },
+        {
+            "id": 3,
+            "title": "Create Kanban Board Layout",
+            "description": "Design 3 columns: todo, doing, done",
+            "status": "todo",
+            "createdAt": "2026-02-17"
+        },
+        {
+            "id": 4,
+            "title": "Fix Navbar Responsive Issue",
+            "description": "Adjust mobile layout using Tailwind breakpoints",
+            "status": "done",
+            "createdAt": "2026-02-16"
+        },
+        {
+            "id": 5,
+            "title": "Refactor Task Component",
+            "description": "Separate card into reusable component and improve props typing",
+            "status": "doing",
+            "createdAt": "2026-02-15"
+        }
+    ]
+}
